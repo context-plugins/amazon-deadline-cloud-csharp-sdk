@@ -12,6 +12,7 @@ Accessor: `client.StorageProfiles` · Source: `src/AmazonDeadlineCloud/Api/Stora
 - **Signature**: `CreateStorageProfile(CreateStorageProfileRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `FarmId`
 - **Returns**: `CreateStorageProfileResponse`
+- **Result**: `Task<ApiResult<CreateStorageProfileResponse, CreateStorageProfileError>> CreateStorageProfileAsResult(CreateStorageProfileRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<CreateStorageProfileError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetServiceQuotaExceededException([NotNullWhen(true)] out ServiceQuotaExceededException? value)` [402] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerErrorException([NotNullWhen(true)] out InternalServerErrorException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -34,6 +35,7 @@ Accessor: `client.StorageProfiles` · Source: `src/AmazonDeadlineCloud/Api/Stora
 - **Signature**: `DeleteStorageProfile(DeleteStorageProfileRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `FarmId`, `StorageProfileId`
 - **Returns**: `IReadOnlyDictionary<string, JsonElement>`
+- **Result**: `Task<ApiResult<IReadOnlyDictionary<string, JsonElement>, DeleteStorageProfileError>> DeleteStorageProfileAsResult(DeleteStorageProfileRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<DeleteStorageProfileError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerErrorException([NotNullWhen(true)] out InternalServerErrorException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -52,6 +54,7 @@ Accessor: `client.StorageProfiles` · Source: `src/AmazonDeadlineCloud/Api/Stora
 - **Signature**: `GetStorageProfile(GetStorageProfileRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `FarmId`, `StorageProfileId`
 - **Returns**: `GetStorageProfileResponse`
+- **Result**: `Task<ApiResult<GetStorageProfileResponse, GetStorageProfileError>> GetStorageProfileAsResult(GetStorageProfileRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<GetStorageProfileError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerErrorException([NotNullWhen(true)] out InternalServerErrorException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -72,6 +75,7 @@ Accessor: `client.StorageProfiles` · Source: `src/AmazonDeadlineCloud/Api/Stora
 - **Signature**: `GetStorageProfileForQueue(GetStorageProfileForQueueRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `FarmId`, `QueueId`, `StorageProfileId`
 - **Returns**: `GetStorageProfileForQueueResponse`
+- **Result**: `Task<ApiResult<GetStorageProfileForQueueResponse, GetStorageProfileForQueueError>> GetStorageProfileForQueueAsResult(GetStorageProfileForQueueRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<GetStorageProfileForQueueError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerErrorException([NotNullWhen(true)] out InternalServerErrorException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -93,6 +97,7 @@ Accessor: `client.StorageProfiles` · Source: `src/AmazonDeadlineCloud/Api/Stora
   - required: `FarmId`
 - **Query params (wire ← C#)**: `nextToken` ← `NextToken`, `maxResults` ← `MaxResults`
 - **Returns**: `ListStorageProfilesResponse`
+- **Result**: `Task<ApiResult<ListStorageProfilesResponse, ListStorageProfilesError>> ListStorageProfilesAsResult(ListStorageProfilesRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<ListStorageProfilesError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerErrorException([NotNullWhen(true)] out InternalServerErrorException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -114,6 +119,7 @@ Accessor: `client.StorageProfiles` · Source: `src/AmazonDeadlineCloud/Api/Stora
   - required: `FarmId`, `QueueId`
 - **Query params (wire ← C#)**: `nextToken` ← `NextToken`, `maxResults` ← `MaxResults`
 - **Returns**: `ListStorageProfilesForQueueResponse`
+- **Result**: `Task<ApiResult<ListStorageProfilesForQueueResponse, ListStorageProfilesForQueueError>> ListStorageProfilesForQueueAsResult(ListStorageProfilesForQueueRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<ListStorageProfilesForQueueError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerErrorException([NotNullWhen(true)] out InternalServerErrorException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -134,6 +140,7 @@ Accessor: `client.StorageProfiles` · Source: `src/AmazonDeadlineCloud/Api/Stora
 - **Signature**: `UpdateStorageProfile(UpdateStorageProfileRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `FarmId`, `StorageProfileId`
 - **Returns**: `IReadOnlyDictionary<string, JsonElement>`
+- **Result**: `Task<ApiResult<IReadOnlyDictionary<string, JsonElement>, UpdateStorageProfileError>> UpdateStorageProfileAsResult(UpdateStorageProfileRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<UpdateStorageProfileError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerErrorException([NotNullWhen(true)] out InternalServerErrorException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 

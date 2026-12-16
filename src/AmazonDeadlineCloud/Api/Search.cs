@@ -54,6 +54,32 @@ public sealed class Search
             cancellationToken);
 
     /// <summary>
+    /// Search Jobs
+    /// </summary>
+    /// <param name="request">The operation's inputs</param>
+    /// <param name="requestOptions">Per-request options that change the timeout, the number of retries, the headers, the log level or the hooks for this call</param>
+    /// <param name="cancellationToken">Cancellation token</param>
+    /// <returns>A <see cref="Task{TResult}"/> of <see cref="ApiResult{T1, T2}"/> of <see cref="SearchJobsResponse"/> of <see cref="SearchJobsError"/> instance.</returns>
+    /// <remarks>
+    /// Searches for jobs.
+    /// </remarks>
+    public Task<ApiResult<SearchJobsResponse, SearchJobsError>> SearchJobsAsResult(SearchJobsRequest request,
+        RequestOptions? requestOptions = null,
+        CancellationToken cancellationToken = default) =>
+        _rawClient.ExecuteResult(
+            _server.Default("/2023-10-12/farms/{farmId}/search/jobs"),
+            [new TemplateParam("farmId", request.FarmId)],
+            [],
+            [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
+            HttpMethod.Post,
+            JsonRequest.Create(request.Body),
+            JsonResponse.Create<SearchJobsResponse>(),
+            SearchJobsError.Response,
+            _auth.Sigv4,
+            requestOptions,
+            cancellationToken);
+
+    /// <summary>
     /// Search Steps
     /// </summary>
     /// <param name="request">The operation's inputs</param>
@@ -68,6 +94,32 @@ public sealed class Search
         RequestOptions? requestOptions = null,
         CancellationToken cancellationToken = default) =>
         _rawClient.Execute(
+            _server.Default("/2023-10-12/farms/{farmId}/search/steps"),
+            [new TemplateParam("farmId", request.FarmId)],
+            [],
+            [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
+            HttpMethod.Post,
+            JsonRequest.Create(request.Body),
+            JsonResponse.Create<SearchStepsResponse>(),
+            SearchStepsError.Response,
+            _auth.Sigv4,
+            requestOptions,
+            cancellationToken);
+
+    /// <summary>
+    /// Search Steps
+    /// </summary>
+    /// <param name="request">The operation's inputs</param>
+    /// <param name="requestOptions">Per-request options that change the timeout, the number of retries, the headers, the log level or the hooks for this call</param>
+    /// <param name="cancellationToken">Cancellation token</param>
+    /// <returns>A <see cref="Task{TResult}"/> of <see cref="ApiResult{T1, T2}"/> of <see cref="SearchStepsResponse"/> of <see cref="SearchStepsError"/> instance.</returns>
+    /// <remarks>
+    /// Searches for steps.
+    /// </remarks>
+    public Task<ApiResult<SearchStepsResponse, SearchStepsError>> SearchStepsAsResult(SearchStepsRequest request,
+        RequestOptions? requestOptions = null,
+        CancellationToken cancellationToken = default) =>
+        _rawClient.ExecuteResult(
             _server.Default("/2023-10-12/farms/{farmId}/search/steps"),
             [new TemplateParam("farmId", request.FarmId)],
             [],
@@ -108,6 +160,32 @@ public sealed class Search
             cancellationToken);
 
     /// <summary>
+    /// Search Tasks
+    /// </summary>
+    /// <param name="request">The operation's inputs</param>
+    /// <param name="requestOptions">Per-request options that change the timeout, the number of retries, the headers, the log level or the hooks for this call</param>
+    /// <param name="cancellationToken">Cancellation token</param>
+    /// <returns>A <see cref="Task{TResult}"/> of <see cref="ApiResult{T1, T2}"/> of <see cref="SearchTasksResponse"/> of <see cref="SearchTasksError"/> instance.</returns>
+    /// <remarks>
+    /// Searches for tasks.
+    /// </remarks>
+    public Task<ApiResult<SearchTasksResponse, SearchTasksError>> SearchTasksAsResult(SearchTasksRequest request,
+        RequestOptions? requestOptions = null,
+        CancellationToken cancellationToken = default) =>
+        _rawClient.ExecuteResult(
+            _server.Default("/2023-10-12/farms/{farmId}/search/tasks"),
+            [new TemplateParam("farmId", request.FarmId)],
+            [],
+            [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
+            HttpMethod.Post,
+            JsonRequest.Create(request.Body),
+            JsonResponse.Create<SearchTasksResponse>(),
+            SearchTasksError.Response,
+            _auth.Sigv4,
+            requestOptions,
+            cancellationToken);
+
+    /// <summary>
     /// Search Workers
     /// </summary>
     /// <param name="request">The operation's inputs</param>
@@ -122,6 +200,32 @@ public sealed class Search
         RequestOptions? requestOptions = null,
         CancellationToken cancellationToken = default) =>
         _rawClient.Execute(
+            _server.Default("/2023-10-12/farms/{farmId}/search/workers"),
+            [new TemplateParam("farmId", request.FarmId)],
+            [],
+            [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
+            HttpMethod.Post,
+            JsonRequest.Create(request.Body),
+            JsonResponse.Create<SearchWorkersResponse>(),
+            SearchWorkersError.Response,
+            _auth.Sigv4,
+            requestOptions,
+            cancellationToken);
+
+    /// <summary>
+    /// Search Workers
+    /// </summary>
+    /// <param name="request">The operation's inputs</param>
+    /// <param name="requestOptions">Per-request options that change the timeout, the number of retries, the headers, the log level or the hooks for this call</param>
+    /// <param name="cancellationToken">Cancellation token</param>
+    /// <returns>A <see cref="Task{TResult}"/> of <see cref="ApiResult{T1, T2}"/> of <see cref="SearchWorkersResponse"/> of <see cref="SearchWorkersError"/> instance.</returns>
+    /// <remarks>
+    /// Searches for workers.
+    /// </remarks>
+    public Task<ApiResult<SearchWorkersResponse, SearchWorkersError>> SearchWorkersAsResult(SearchWorkersRequest request,
+        RequestOptions? requestOptions = null,
+        CancellationToken cancellationToken = default) =>
+        _rawClient.ExecuteResult(
             _server.Default("/2023-10-12/farms/{farmId}/search/workers"),
             [new TemplateParam("farmId", request.FarmId)],
             [],

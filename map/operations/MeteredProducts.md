@@ -12,6 +12,7 @@ Accessor: `client.MeteredProducts` · Source: `src/AmazonDeadlineCloud/Api/Meter
 - **Signature**: `DeleteMeteredProduct(DeleteMeteredProductRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `LicenseEndpointId`, `ProductId`
 - **Returns**: `IReadOnlyDictionary<string, JsonElement>`
+- **Result**: `Task<ApiResult<IReadOnlyDictionary<string, JsonElement>, DeleteMeteredProductError>> DeleteMeteredProductAsResult(DeleteMeteredProductRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<DeleteMeteredProductError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerErrorException([NotNullWhen(true)] out InternalServerErrorException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -31,6 +32,7 @@ Accessor: `client.MeteredProducts` · Source: `src/AmazonDeadlineCloud/Api/Meter
 - **Signature**: `ListAvailableMeteredProducts(ListAvailableMeteredProductsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Query params (wire ← C#)**: `nextToken` ← `NextToken`, `maxResults` ← `MaxResults`
 - **Returns**: `ListAvailableMeteredProductsResponse`
+- **Result**: `Task<ApiResult<ListAvailableMeteredProductsResponse, ListAvailableMeteredProductsError>> ListAvailableMeteredProductsAsResult(ListAvailableMeteredProductsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<ListAvailableMeteredProductsError>` — **Case A (typed)**
 - **Error accessors**: `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerErrorException([NotNullWhen(true)] out InternalServerErrorException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -49,6 +51,7 @@ Accessor: `client.MeteredProducts` · Source: `src/AmazonDeadlineCloud/Api/Meter
   - required: `LicenseEndpointId`
 - **Query params (wire ← C#)**: `nextToken` ← `NextToken`, `maxResults` ← `MaxResults`
 - **Returns**: `ListMeteredProductsResponse`
+- **Result**: `Task<ApiResult<ListMeteredProductsResponse, ListMeteredProductsError>> ListMeteredProductsAsResult(ListMeteredProductsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<ListMeteredProductsError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerErrorException([NotNullWhen(true)] out InternalServerErrorException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -69,6 +72,7 @@ Accessor: `client.MeteredProducts` · Source: `src/AmazonDeadlineCloud/Api/Meter
 - **Signature**: `PutMeteredProduct(PutMeteredProductRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `LicenseEndpointId`, `ProductId`
 - **Returns**: `IReadOnlyDictionary<string, JsonElement>`
+- **Result**: `Task<ApiResult<IReadOnlyDictionary<string, JsonElement>, PutMeteredProductError>> PutMeteredProductAsResult(PutMeteredProductRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<PutMeteredProductError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerErrorException([NotNullWhen(true)] out InternalServerErrorException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 

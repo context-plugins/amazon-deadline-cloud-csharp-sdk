@@ -12,6 +12,7 @@ Accessor: `client.Environments` · Source: `src/AmazonDeadlineCloud/Api/Environm
 - **Signature**: `CreateQueueEnvironment(CreateQueueEnvironmentRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `FarmId`, `QueueId`
 - **Returns**: `CreateQueueEnvironmentResponse`
+- **Result**: `Task<ApiResult<CreateQueueEnvironmentResponse, CreateQueueEnvironmentError>> CreateQueueEnvironmentAsResult(CreateQueueEnvironmentRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<CreateQueueEnvironmentError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetServiceQuotaExceededException([NotNullWhen(true)] out ServiceQuotaExceededException? value)` [402] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerErrorException([NotNullWhen(true)] out InternalServerErrorException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -34,6 +35,7 @@ Accessor: `client.Environments` · Source: `src/AmazonDeadlineCloud/Api/Environm
 - **Signature**: `DeleteQueueEnvironment(DeleteQueueEnvironmentRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `FarmId`, `QueueId`, `QueueEnvironmentId`
 - **Returns**: `IReadOnlyDictionary<string, JsonElement>`
+- **Result**: `Task<ApiResult<IReadOnlyDictionary<string, JsonElement>, DeleteQueueEnvironmentError>> DeleteQueueEnvironmentAsResult(DeleteQueueEnvironmentRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<DeleteQueueEnvironmentError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerErrorException([NotNullWhen(true)] out InternalServerErrorException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -52,6 +54,7 @@ Accessor: `client.Environments` · Source: `src/AmazonDeadlineCloud/Api/Environm
 - **Signature**: `GetQueueEnvironment(GetQueueEnvironmentRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `FarmId`, `QueueId`, `QueueEnvironmentId`
 - **Returns**: `GetQueueEnvironmentResponse`
+- **Result**: `Task<ApiResult<GetQueueEnvironmentResponse, GetQueueEnvironmentError>> GetQueueEnvironmentAsResult(GetQueueEnvironmentRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<GetQueueEnvironmentError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerErrorException([NotNullWhen(true)] out InternalServerErrorException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -73,6 +76,7 @@ Accessor: `client.Environments` · Source: `src/AmazonDeadlineCloud/Api/Environm
   - required: `FarmId`, `QueueId`
 - **Query params (wire ← C#)**: `nextToken` ← `NextToken`, `maxResults` ← `MaxResults`
 - **Returns**: `ListQueueEnvironmentsResponse`
+- **Result**: `Task<ApiResult<ListQueueEnvironmentsResponse, ListQueueEnvironmentsError>> ListQueueEnvironmentsAsResult(ListQueueEnvironmentsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<ListQueueEnvironmentsError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerErrorException([NotNullWhen(true)] out InternalServerErrorException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -93,6 +97,7 @@ Accessor: `client.Environments` · Source: `src/AmazonDeadlineCloud/Api/Environm
 - **Signature**: `UpdateQueueEnvironment(UpdateQueueEnvironmentRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `FarmId`, `QueueId`, `QueueEnvironmentId`
 - **Returns**: `IReadOnlyDictionary<string, JsonElement>`
+- **Result**: `Task<ApiResult<IReadOnlyDictionary<string, JsonElement>, UpdateQueueEnvironmentError>> UpdateQueueEnvironmentAsResult(UpdateQueueEnvironmentRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<UpdateQueueEnvironmentError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerErrorException([NotNullWhen(true)] out InternalServerErrorException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 

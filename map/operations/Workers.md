@@ -12,6 +12,7 @@ Accessor: `client.Workers` · Source: `src/AmazonDeadlineCloud/Api/Workers.cs` �
 - **Signature**: `CreateWorker(CreateWorkerRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `FarmId`, `FleetId`
 - **Returns**: `CreateWorkerResponse`
+- **Result**: `Task<ApiResult<CreateWorkerResponse, CreateWorkerError>> CreateWorkerAsResult(CreateWorkerRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<CreateWorkerError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetConflictException([NotNullWhen(true)] out ConflictException? value)` [409] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerErrorException([NotNullWhen(true)] out InternalServerErrorException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -34,6 +35,7 @@ Accessor: `client.Workers` · Source: `src/AmazonDeadlineCloud/Api/Workers.cs` �
 - **Signature**: `DeleteWorker(DeleteWorkerRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `FarmId`, `FleetId`, `WorkerId`
 - **Returns**: `IReadOnlyDictionary<string, JsonElement>`
+- **Result**: `Task<ApiResult<IReadOnlyDictionary<string, JsonElement>, DeleteWorkerError>> DeleteWorkerAsResult(DeleteWorkerRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<DeleteWorkerError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetConflictException([NotNullWhen(true)] out ConflictException? value)` [409] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerErrorException([NotNullWhen(true)] out InternalServerErrorException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -54,6 +56,7 @@ Accessor: `client.Workers` · Source: `src/AmazonDeadlineCloud/Api/Workers.cs` �
 - **Signature**: `GetWorker(GetWorkerRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `FarmId`, `FleetId`, `WorkerId`
 - **Returns**: `GetWorkerResponse`
+- **Result**: `Task<ApiResult<GetWorkerResponse, GetWorkerError>> GetWorkerAsResult(GetWorkerRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<GetWorkerError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerErrorException([NotNullWhen(true)] out InternalServerErrorException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -75,6 +78,7 @@ Accessor: `client.Workers` · Source: `src/AmazonDeadlineCloud/Api/Workers.cs` �
   - required: `FarmId`, `FleetId`
 - **Query params (wire ← C#)**: `nextToken` ← `NextToken`, `maxResults` ← `MaxResults`
 - **Returns**: `ListWorkersResponse`
+- **Result**: `Task<ApiResult<ListWorkersResponse, ListWorkersError>> ListWorkersAsResult(ListWorkersRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<ListWorkersError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerErrorException([NotNullWhen(true)] out InternalServerErrorException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -95,6 +99,7 @@ Accessor: `client.Workers` · Source: `src/AmazonDeadlineCloud/Api/Workers.cs` �
 - **Signature**: `UpdateWorker(UpdateWorkerRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `FarmId`, `FleetId`, `WorkerId`
 - **Returns**: `UpdateWorkerResponse`
+- **Result**: `Task<ApiResult<UpdateWorkerResponse, UpdateWorkerError>> UpdateWorkerAsResult(UpdateWorkerRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<UpdateWorkerError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetConflictException([NotNullWhen(true)] out ConflictException? value)` [409] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerErrorException([NotNullWhen(true)] out InternalServerErrorException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 

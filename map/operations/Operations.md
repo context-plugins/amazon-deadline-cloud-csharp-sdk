@@ -12,6 +12,7 @@ Accessor: `client.Operations` · Source: `src/AmazonDeadlineCloud/Api/Operations
 - **Signature**: `AssumeFleetRoleForRead(AssumeFleetRoleForReadRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `FarmId`, `FleetId`
 - **Returns**: `AssumeFleetRoleForReadResponse`
+- **Result**: `Task<ApiResult<AssumeFleetRoleForReadResponse, AssumeFleetRoleForReadError>> AssumeFleetRoleForReadAsResult(AssumeFleetRoleForReadRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<AssumeFleetRoleForReadError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerErrorException([NotNullWhen(true)] out InternalServerErrorException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -32,6 +33,7 @@ Accessor: `client.Operations` · Source: `src/AmazonDeadlineCloud/Api/Operations
 - **Signature**: `AssumeFleetRoleForWorker(AssumeFleetRoleForWorkerRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `FarmId`, `FleetId`, `WorkerId`
 - **Returns**: `AssumeFleetRoleForWorkerResponse`
+- **Result**: `Task<ApiResult<AssumeFleetRoleForWorkerResponse, AssumeFleetRoleForWorkerError>> AssumeFleetRoleForWorkerAsResult(AssumeFleetRoleForWorkerRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<AssumeFleetRoleForWorkerError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetConflictException([NotNullWhen(true)] out ConflictException? value)` [409] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerErrorException([NotNullWhen(true)] out InternalServerErrorException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -53,6 +55,7 @@ Accessor: `client.Operations` · Source: `src/AmazonDeadlineCloud/Api/Operations
 - **Signature**: `AssumeQueueRoleForRead(AssumeQueueRoleForReadRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `FarmId`, `QueueId`
 - **Returns**: `AssumeQueueRoleForReadResponse`
+- **Result**: `Task<ApiResult<AssumeQueueRoleForReadResponse, AssumeQueueRoleForReadError>> AssumeQueueRoleForReadAsResult(AssumeQueueRoleForReadRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<AssumeQueueRoleForReadError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerErrorException([NotNullWhen(true)] out InternalServerErrorException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -73,6 +76,7 @@ Accessor: `client.Operations` · Source: `src/AmazonDeadlineCloud/Api/Operations
 - **Signature**: `AssumeQueueRoleForUser(AssumeQueueRoleForUserRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `FarmId`, `QueueId`
 - **Returns**: `AssumeQueueRoleForUserResponse`
+- **Result**: `Task<ApiResult<AssumeQueueRoleForUserResponse, AssumeQueueRoleForUserError>> AssumeQueueRoleForUserAsResult(AssumeQueueRoleForUserRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<AssumeQueueRoleForUserError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerErrorException([NotNullWhen(true)] out InternalServerErrorException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -94,6 +98,7 @@ Accessor: `client.Operations` · Source: `src/AmazonDeadlineCloud/Api/Operations
   - required: `FarmId`, `FleetId`, `WorkerId`, `QueueId`
 - **Query params (wire ← C#)**: `queueId` ← `QueueId`
 - **Returns**: `AssumeQueueRoleForWorkerResponse`
+- **Result**: `Task<ApiResult<AssumeQueueRoleForWorkerResponse, AssumeQueueRoleForWorkerError>> AssumeQueueRoleForWorkerAsResult(AssumeQueueRoleForWorkerRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<AssumeQueueRoleForWorkerError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetConflictException([NotNullWhen(true)] out ConflictException? value)` [409] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerErrorException([NotNullWhen(true)] out InternalServerErrorException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -114,6 +119,7 @@ Accessor: `client.Operations` · Source: `src/AmazonDeadlineCloud/Api/Operations
 - **Auth**: `options.Sigv4`
 - **Signature**: `BatchGetJob(BatchGetJobRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Returns**: `BatchGetJobResponse`
+- **Result**: `Task<ApiResult<BatchGetJobResponse, BatchGetJobApiError>> BatchGetJobAsResult(BatchGetJobRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<BatchGetJobApiError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerErrorException([NotNullWhen(true)] out InternalServerErrorException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -134,6 +140,7 @@ Accessor: `client.Operations` · Source: `src/AmazonDeadlineCloud/Api/Operations
 - **Signature**: `BatchGetJobEntity(BatchGetJobEntityRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `FarmId`, `FleetId`, `WorkerId`
 - **Returns**: `BatchGetJobEntityResponse`
+- **Result**: `Task<ApiResult<BatchGetJobEntityResponse, BatchGetJobEntityError>> BatchGetJobEntityAsResult(BatchGetJobEntityRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<BatchGetJobEntityError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerErrorException([NotNullWhen(true)] out InternalServerErrorException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -154,6 +161,7 @@ Accessor: `client.Operations` · Source: `src/AmazonDeadlineCloud/Api/Operations
 - **Auth**: `options.Sigv4`
 - **Signature**: `BatchGetSession(BatchGetSessionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Returns**: `BatchGetSessionResponse`
+- **Result**: `Task<ApiResult<BatchGetSessionResponse, BatchGetSessionApiError>> BatchGetSessionAsResult(BatchGetSessionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<BatchGetSessionApiError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerErrorException([NotNullWhen(true)] out InternalServerErrorException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -173,6 +181,7 @@ Accessor: `client.Operations` · Source: `src/AmazonDeadlineCloud/Api/Operations
 - **Auth**: `options.Sigv4`
 - **Signature**: `BatchGetSessionAction(BatchGetSessionActionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Returns**: `BatchGetSessionActionResponse`
+- **Result**: `Task<ApiResult<BatchGetSessionActionResponse, BatchGetSessionActionApiError>> BatchGetSessionActionAsResult(BatchGetSessionActionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<BatchGetSessionActionApiError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerErrorException([NotNullWhen(true)] out InternalServerErrorException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -192,6 +201,7 @@ Accessor: `client.Operations` · Source: `src/AmazonDeadlineCloud/Api/Operations
 - **Auth**: `options.Sigv4`
 - **Signature**: `BatchGetStep(BatchGetStepRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Returns**: `BatchGetStepResponse`
+- **Result**: `Task<ApiResult<BatchGetStepResponse, BatchGetStepApiError>> BatchGetStepAsResult(BatchGetStepRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<BatchGetStepApiError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerErrorException([NotNullWhen(true)] out InternalServerErrorException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -211,6 +221,7 @@ Accessor: `client.Operations` · Source: `src/AmazonDeadlineCloud/Api/Operations
 - **Auth**: `options.Sigv4`
 - **Signature**: `BatchGetTask(BatchGetTaskRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Returns**: `BatchGetTaskResponse`
+- **Result**: `Task<ApiResult<BatchGetTaskResponse, BatchGetTaskApiError>> BatchGetTaskAsResult(BatchGetTaskRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<BatchGetTaskApiError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerErrorException([NotNullWhen(true)] out InternalServerErrorException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -230,6 +241,7 @@ Accessor: `client.Operations` · Source: `src/AmazonDeadlineCloud/Api/Operations
 - **Auth**: `options.Sigv4`
 - **Signature**: `BatchGetWorker(BatchGetWorkerRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Returns**: `BatchGetWorkerResponse`
+- **Result**: `Task<ApiResult<BatchGetWorkerResponse, BatchGetWorkerApiError>> BatchGetWorkerAsResult(BatchGetWorkerRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<BatchGetWorkerApiError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerErrorException([NotNullWhen(true)] out InternalServerErrorException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -249,6 +261,7 @@ Accessor: `client.Operations` · Source: `src/AmazonDeadlineCloud/Api/Operations
 - **Auth**: `options.Sigv4`
 - **Signature**: `BatchUpdateJob(BatchUpdateJobRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Returns**: `BatchUpdateJobResponse`
+- **Result**: `Task<ApiResult<BatchUpdateJobResponse, BatchUpdateJobApiError>> BatchUpdateJobAsResult(BatchUpdateJobRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<BatchUpdateJobApiError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerErrorException([NotNullWhen(true)] out InternalServerErrorException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -268,6 +281,7 @@ Accessor: `client.Operations` · Source: `src/AmazonDeadlineCloud/Api/Operations
 - **Auth**: `options.Sigv4`
 - **Signature**: `BatchUpdateTask(BatchUpdateTaskRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Returns**: `BatchUpdateTaskResponse`
+- **Result**: `Task<ApiResult<BatchUpdateTaskResponse, BatchUpdateTaskApiError>> BatchUpdateTaskAsResult(BatchUpdateTaskRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<BatchUpdateTaskApiError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerErrorException([NotNullWhen(true)] out InternalServerErrorException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -288,6 +302,7 @@ Accessor: `client.Operations` · Source: `src/AmazonDeadlineCloud/Api/Operations
 - **Signature**: `CopyJobTemplate(CopyJobTemplateRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `FarmId`, `QueueId`, `JobId`
 - **Returns**: `CopyJobTemplateResponse`
+- **Result**: `Task<ApiResult<CopyJobTemplateResponse, CopyJobTemplateError>> CopyJobTemplateAsResult(CopyJobTemplateRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<CopyJobTemplateError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerErrorException([NotNullWhen(true)] out InternalServerErrorException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -309,6 +324,7 @@ Accessor: `client.Operations` · Source: `src/AmazonDeadlineCloud/Api/Operations
 - **Signature**: `GetMonitorSettings(GetMonitorSettingsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `MonitorId`
 - **Returns**: `GetMonitorSettingsResponse`
+- **Result**: `Task<ApiResult<GetMonitorSettingsResponse, GetMonitorSettingsError>> GetMonitorSettingsAsResult(GetMonitorSettingsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<GetMonitorSettingsError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerErrorException([NotNullWhen(true)] out InternalServerErrorException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -329,6 +345,7 @@ Accessor: `client.Operations` · Source: `src/AmazonDeadlineCloud/Api/Operations
 - **Signature**: `GetSessionAction(GetSessionActionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `FarmId`, `QueueId`, `JobId`, `SessionActionId`
 - **Returns**: `GetSessionActionResponse`
+- **Result**: `Task<ApiResult<GetSessionActionResponse, GetSessionActionError>> GetSessionActionAsResult(GetSessionActionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<GetSessionActionError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerErrorException([NotNullWhen(true)] out InternalServerErrorException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -350,6 +367,7 @@ Accessor: `client.Operations` · Source: `src/AmazonDeadlineCloud/Api/Operations
   - required: `FarmId`, `AggregationId`
 - **Query params (wire ← C#)**: `aggregationId` ← `AggregationId`, `nextToken` ← `NextToken`, `maxResults` ← `MaxResults`
 - **Returns**: `GetSessionsStatisticsAggregationResponse`
+- **Result**: `Task<ApiResult<GetSessionsStatisticsAggregationResponse, GetSessionsStatisticsAggregationError>> GetSessionsStatisticsAggregationAsResult(GetSessionsStatisticsAggregationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<GetSessionsStatisticsAggregationError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerErrorException([NotNullWhen(true)] out InternalServerErrorException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -371,6 +389,7 @@ Accessor: `client.Operations` · Source: `src/AmazonDeadlineCloud/Api/Operations
   - required: `FarmId`, `QueueId`, `JobId`
 - **Query params (wire ← C#)**: `nextToken` ← `NextToken`, `maxResults` ← `MaxResults`
 - **Returns**: `ListJobParameterDefinitionsResponse`
+- **Result**: `Task<ApiResult<ListJobParameterDefinitionsResponse, ListJobParameterDefinitionsError>> ListJobParameterDefinitionsAsResult(ListJobParameterDefinitionsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<ListJobParameterDefinitionsError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerErrorException([NotNullWhen(true)] out InternalServerErrorException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -392,6 +411,7 @@ Accessor: `client.Operations` · Source: `src/AmazonDeadlineCloud/Api/Operations
   - required: `PrincipalId`
 - **Query params (wire ← C#)**: `principalId` ← `PrincipalId`, `nextToken` ← `NextToken`, `maxResults` ← `MaxResults`, `identityStoreId` ← `IdentityStoreId`, `identityCenterRegion` ← `IdentityCenterRegion`, `resourceTypes` ← `ResourceTypes`
 - **Returns**: `ListMembershipsResponse`
+- **Result**: `Task<ApiResult<ListMembershipsResponse, ListMembershipsError>> ListMembershipsAsResult(ListMembershipsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<ListMembershipsError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerErrorException([NotNullWhen(true)] out InternalServerErrorException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -414,6 +434,7 @@ Accessor: `client.Operations` · Source: `src/AmazonDeadlineCloud/Api/Operations
   - required: `FarmId`, `QueueId`, `JobId`
 - **Query params (wire ← C#)**: `nextToken` ← `NextToken`, `maxResults` ← `MaxResults`, `sessionId` ← `SessionId`, `taskId` ← `TaskId`
 - **Returns**: `ListSessionActionsResponse`
+- **Result**: `Task<ApiResult<ListSessionActionsResponse, ListSessionActionsError>> ListSessionActionsAsResult(ListSessionActionsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<ListSessionActionsError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerErrorException([NotNullWhen(true)] out InternalServerErrorException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -435,6 +456,7 @@ Accessor: `client.Operations` · Source: `src/AmazonDeadlineCloud/Api/Operations
   - required: `FarmId`, `QueueId`, `JobId`, `StepId`
 - **Query params (wire ← C#)**: `nextToken` ← `NextToken`, `maxResults` ← `MaxResults`
 - **Returns**: `ListStepConsumersResponse`
+- **Result**: `Task<ApiResult<ListStepConsumersResponse, ListStepConsumersError>> ListStepConsumersAsResult(ListStepConsumersRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<ListStepConsumersError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerErrorException([NotNullWhen(true)] out InternalServerErrorException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -456,6 +478,7 @@ Accessor: `client.Operations` · Source: `src/AmazonDeadlineCloud/Api/Operations
   - required: `FarmId`, `QueueId`, `JobId`, `StepId`
 - **Query params (wire ← C#)**: `nextToken` ← `NextToken`, `maxResults` ← `MaxResults`
 - **Returns**: `ListStepDependenciesResponse`
+- **Result**: `Task<ApiResult<ListStepDependenciesResponse, ListStepDependenciesError>> ListStepDependenciesAsResult(ListStepDependenciesRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<ListStepDependenciesError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerErrorException([NotNullWhen(true)] out InternalServerErrorException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -476,6 +499,7 @@ Accessor: `client.Operations` · Source: `src/AmazonDeadlineCloud/Api/Operations
 - **Signature**: `StartSessionsStatisticsAggregation(StartSessionsStatisticsAggregationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `FarmId`
 - **Returns**: `StartSessionsStatisticsAggregationResponse`
+- **Result**: `Task<ApiResult<StartSessionsStatisticsAggregationResponse, StartSessionsStatisticsAggregationError>> StartSessionsStatisticsAggregationAsResult(StartSessionsStatisticsAggregationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<StartSessionsStatisticsAggregationError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerErrorException([NotNullWhen(true)] out InternalServerErrorException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -497,6 +521,7 @@ Accessor: `client.Operations` · Source: `src/AmazonDeadlineCloud/Api/Operations
 - **Signature**: `UpdateMonitorSettings(UpdateMonitorSettingsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `MonitorId`
 - **Returns**: `IReadOnlyDictionary<string, JsonElement>`
+- **Result**: `Task<ApiResult<IReadOnlyDictionary<string, JsonElement>, UpdateMonitorSettingsError>> UpdateMonitorSettingsAsResult(UpdateMonitorSettingsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<UpdateMonitorSettingsError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerErrorException([NotNullWhen(true)] out InternalServerErrorException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -517,6 +542,7 @@ Accessor: `client.Operations` · Source: `src/AmazonDeadlineCloud/Api/Operations
 - **Signature**: `UpdateWorkerSchedule(UpdateWorkerScheduleRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `FarmId`, `FleetId`, `WorkerId`
 - **Returns**: `UpdateWorkerScheduleResponse`
+- **Result**: `Task<ApiResult<UpdateWorkerScheduleResponse, UpdateWorkerScheduleError>> UpdateWorkerScheduleAsResult(UpdateWorkerScheduleRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<UpdateWorkerScheduleError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetConflictException([NotNullWhen(true)] out ConflictException? value)` [409] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerErrorException([NotNullWhen(true)] out InternalServerErrorException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 

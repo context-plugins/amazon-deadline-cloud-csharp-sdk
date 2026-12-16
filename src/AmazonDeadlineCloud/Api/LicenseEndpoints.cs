@@ -59,6 +59,35 @@ public sealed class LicenseEndpoints
             cancellationToken);
 
     /// <summary>
+    /// Create License Endpoint
+    /// </summary>
+    /// <param name="request">The operation's inputs</param>
+    /// <param name="requestOptions">Per-request options that change the timeout, the number of retries, the headers, the log level or the hooks for this call</param>
+    /// <param name="cancellationToken">Cancellation token</param>
+    /// <returns>A <see cref="Task{TResult}"/> of <see cref="ApiResult{T1, T2}"/> of <see cref="CreateLicenseEndpointResponse"/> of <see cref="CreateLicenseEndpointError"/> instance.</returns>
+    /// <remarks>
+    /// Creates a license endpoint to integrate your various licensed software used for rendering on Deadline Cloud.
+    /// </remarks>
+    public Task<ApiResult<CreateLicenseEndpointResponse, CreateLicenseEndpointError>> CreateLicenseEndpointAsResult(CreateLicenseEndpointRequest request,
+        RequestOptions? requestOptions = null,
+        CancellationToken cancellationToken = default) =>
+        _rawClient.ExecuteResult(
+            _server.Default("/2023-10-12/license-endpoints"),
+            [],
+            [],
+            [
+                new HeaderParam("X-Amz-Client-Token", request.XAmzClientToken),
+                new HeaderParam("Idempotency-Key", Guid.NewGuid()),
+            ],
+            HttpMethod.Post,
+            JsonRequest.Create(request.Body),
+            JsonResponse.Create<CreateLicenseEndpointResponse>(),
+            CreateLicenseEndpointError.Response,
+            _auth.Sigv4,
+            requestOptions,
+            cancellationToken);
+
+    /// <summary>
     /// Delete License Endpoint
     /// </summary>
     /// <param name="request">The operation's inputs</param>
@@ -73,6 +102,32 @@ public sealed class LicenseEndpoints
         RequestOptions? requestOptions = null,
         CancellationToken cancellationToken = default) =>
         _rawClient.Execute(
+            _server.Default("/2023-10-12/license-endpoints/{licenseEndpointId}"),
+            [new TemplateParam("licenseEndpointId", request.LicenseEndpointId)],
+            [],
+            [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
+            HttpMethod.Delete,
+            EmptyBody.Instance,
+            JsonResponse.Create<IReadOnlyDictionary<string, JsonElement>>(),
+            DeleteLicenseEndpointError.Response,
+            _auth.Sigv4,
+            requestOptions,
+            cancellationToken);
+
+    /// <summary>
+    /// Delete License Endpoint
+    /// </summary>
+    /// <param name="request">The operation's inputs</param>
+    /// <param name="requestOptions">Per-request options that change the timeout, the number of retries, the headers, the log level or the hooks for this call</param>
+    /// <param name="cancellationToken">Cancellation token</param>
+    /// <returns>A <see cref="Task{TResult}"/> of <see cref="ApiResult{T1, T2}"/> of <see cref="IReadOnlyDictionary{TKey, TValue}"/> of <see cref="JsonElement"/> of <see cref="DeleteLicenseEndpointError"/> instance.</returns>
+    /// <remarks>
+    /// Deletes a license endpoint.
+    /// </remarks>
+    public Task<ApiResult<IReadOnlyDictionary<string, JsonElement>, DeleteLicenseEndpointError>> DeleteLicenseEndpointAsResult(DeleteLicenseEndpointRequest request,
+        RequestOptions? requestOptions = null,
+        CancellationToken cancellationToken = default) =>
+        _rawClient.ExecuteResult(
             _server.Default("/2023-10-12/license-endpoints/{licenseEndpointId}"),
             [new TemplateParam("licenseEndpointId", request.LicenseEndpointId)],
             [],
@@ -113,6 +168,32 @@ public sealed class LicenseEndpoints
             cancellationToken);
 
     /// <summary>
+    /// Get License Endpoint
+    /// </summary>
+    /// <param name="request">The operation's inputs</param>
+    /// <param name="requestOptions">Per-request options that change the timeout, the number of retries, the headers, the log level or the hooks for this call</param>
+    /// <param name="cancellationToken">Cancellation token</param>
+    /// <returns>A <see cref="Task{TResult}"/> of <see cref="ApiResult{T1, T2}"/> of <see cref="GetLicenseEndpointResponse"/> of <see cref="GetLicenseEndpointError"/> instance.</returns>
+    /// <remarks>
+    /// Gets a licence endpoint.
+    /// </remarks>
+    public Task<ApiResult<GetLicenseEndpointResponse, GetLicenseEndpointError>> GetLicenseEndpointAsResult(GetLicenseEndpointRequest request,
+        RequestOptions? requestOptions = null,
+        CancellationToken cancellationToken = default) =>
+        _rawClient.ExecuteResult(
+            _server.Default("/2023-10-12/license-endpoints/{licenseEndpointId}"),
+            [new TemplateParam("licenseEndpointId", request.LicenseEndpointId)],
+            [],
+            [],
+            HttpMethod.Get,
+            EmptyBody.Instance,
+            JsonResponse.Create<GetLicenseEndpointResponse>(),
+            GetLicenseEndpointError.Response,
+            _auth.Sigv4,
+            requestOptions,
+            cancellationToken);
+
+    /// <summary>
     /// List License Endpoints
     /// </summary>
     /// <param name="request">The operation's inputs</param>
@@ -127,6 +208,32 @@ public sealed class LicenseEndpoints
         RequestOptions? requestOptions = null,
         CancellationToken cancellationToken = default) =>
         _rawClient.Execute(
+            _server.Default("/2023-10-12/license-endpoints"),
+            [],
+            [new Param("nextToken", request.NextToken), new Param("maxResults", request.MaxResults)],
+            [],
+            HttpMethod.Get,
+            EmptyBody.Instance,
+            JsonResponse.Create<ListLicenseEndpointsResponse>(),
+            ListLicenseEndpointsError.Response,
+            _auth.Sigv4,
+            requestOptions,
+            cancellationToken);
+
+    /// <summary>
+    /// List License Endpoints
+    /// </summary>
+    /// <param name="request">The operation's inputs</param>
+    /// <param name="requestOptions">Per-request options that change the timeout, the number of retries, the headers, the log level or the hooks for this call</param>
+    /// <param name="cancellationToken">Cancellation token</param>
+    /// <returns>A <see cref="Task{TResult}"/> of <see cref="ApiResult{T1, T2}"/> of <see cref="ListLicenseEndpointsResponse"/> of <see cref="ListLicenseEndpointsError"/> instance.</returns>
+    /// <remarks>
+    /// Lists license endpoints.
+    /// </remarks>
+    public Task<ApiResult<ListLicenseEndpointsResponse, ListLicenseEndpointsError>> ListLicenseEndpointsAsResult(ListLicenseEndpointsRequest request,
+        RequestOptions? requestOptions = null,
+        CancellationToken cancellationToken = default) =>
+        _rawClient.ExecuteResult(
             _server.Default("/2023-10-12/license-endpoints"),
             [],
             [new Param("nextToken", request.NextToken), new Param("maxResults", request.MaxResults)],

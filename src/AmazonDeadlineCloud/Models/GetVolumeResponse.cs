@@ -73,8 +73,9 @@ public record GetVolumeResponse
     /// <summary>
     /// The EBS volume type.
     /// </summary>
+    [JsonInclude]
     [JsonPropertyName("volumeType")]
-    public string VolumeType { get; } = "gp3";
+    public string VolumeType { get; private init; } = "gp3";
 
     /// <summary>
     /// The IOPS of the volume.
